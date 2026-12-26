@@ -232,8 +232,8 @@ function draw(ctx, scene, t) {
 }
 
 export default function BirthdaySakura({
-  name = "Friend",
-  from = "",
+  name = "Naomi",
+  from = "Seyi",
   message = "May this year bloom for you: good health, big wins and plenty of joy.",
 }) {
   const canvasRef = useRef(null);
